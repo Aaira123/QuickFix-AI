@@ -15,9 +15,43 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    ```bash
    npx expo start
    ```
+   # QuickFix AI
+
+QuickFix AI is an AI-powered smart service booking mobile application developed using Expo React Native and TypeScript.
+
+## Features
+- AI Assistant
+- Service Booking
+- Provider Portal
+- Dashboard
+- Multi-language Support
+- Dark/Light Mode
+
+## Technologies Used
+- Expo React Native
+- TypeScript
+- Expo Router
+- Firebase
+- React Native Components
+
+## APIs Used
+- Firebase Authentication
+- Firebase Firestore
+
+## Developed Agents
+- AI Service Recommendation Agent
+- Booking Management Agent
+- Provider Matching Agent
+
+## Architecture
+Frontend developed in React Native Expo.
+Backend connected using Firebase services.
+
+## Innovation
+QuickFix AI simplifies informal service booking using AI-driven workflows and multilingual support.
 
 In the output, you'll find options to open the app in a
-
+  https://drive.google.com/file/d/1pwQQwJsRN6ke2SZW3NqhDecpphSEiYWC/view?usp=drivesdk  
 - [development build](https://docs.expo.dev/develop/development-builds/introduction/)
 - [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
 - [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
